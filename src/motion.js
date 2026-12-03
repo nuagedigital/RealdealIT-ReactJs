@@ -106,18 +106,20 @@ export function initHome(){const reduced=matchMedia('(prefers-reduced-motion: re
     const shotSeqs = shotEls.map(el => makeSeq(el.dataset.seq, el.querySelector('canvas')));
     near('#services', shotSeqs);
     const names = ['Source', 'Verify', 'Configure', 'Deliver & support']; let cur = 0;
-    let svc; svc = gsap.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '#services', start: 'top 75%', end: 'bottom 25%', scrub: .85,
-      onUpdate: st => {
-        const i = Math.max(0, Math.min(shotEls.length - 1, Math.floor(st.progress * shotEls.length)));
-        if (i !== cur) { cur = i; steps.forEach((el, k) => el.classList.toggle('on', k === i)); cap.textContent = `Step ${i + 1} of 4 · ${names[i]}`; }
-      } } });
+    // Pinned for 4 viewport heights so every step (and its clip) gets its own stretch of scroll.
+    // Step i owns timeline time [i, i+1); the label follows the timeline time, so it always matches the visible photo.
+    const setStep = i => { if (i === cur) return; cur = i; steps.forEach((el, k) => el.classList.toggle('on', k === i)); cap.textContent = `Step ${i + 1} of 4 · ${names[i]}`; };
+    const svc = gsap.timeline({ defaults: { ease: 'none' },
+      onUpdate: () => setStep(Math.max(0, Math.min(shotEls.length - 1, Math.floor(svc.time() + .05)))),
+      scrollTrigger: { trigger: '#services', start: 'top top', end: () => '+=' + Math.round(innerHeight * 4), pin: true, pinSpacing: true, scrub: 1.2, anticipatePin: 1, invalidateOnRefresh: true } });
     shotEls.forEach((el, i) => {
-      const t0 = i === 0 ? 0 : i - .45;
-      svc.fromTo(el, { scale: 1.06 }, { scale: 1, duration: 1.2 }, t0)
-         .to(shotSeqs[i], { p: 1, duration: 1.45, onUpdate: shotSeqs[i].draw }, t0);
-      if (i) svc.fromTo(el, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: .9, ease: 'power2.inOut' }, t0);
+      const t0 = i === 0 ? 0 : i - .35;
+      svc.fromTo(el, { scale: 1.06 }, { scale: 1, duration: 1.1 }, t0)
+         .to(shotSeqs[i], { p: 1, duration: i === 0 ? 1 : 1.3, onUpdate: shotSeqs[i].draw }, t0);
+      if (i) svc.fromTo(el, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: .6, ease: 'power2.inOut' }, t0);
     });
-    svc.to({}, { duration: .5 });
+    // hold on the last step before the section releases
+    svc.to({}, { duration: .5 }, shotEls.length);
 
     // 05 EQUIPMENT: cards rise; photos drift inside their frames
     gsap.utils.toArray('.tile').forEach((c, i) => gsap.from(c, { y: 70, opacity: 0, duration: 1.1, ease: 'power3.out', delay: (i % 3) * .08, scrollTrigger: { trigger: c, start: 'top 94%' } }));
