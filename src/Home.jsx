@@ -1,18 +1,19 @@
 import React,{useEffect} from 'react';
 import {initHome} from './motion';
+import {Link} from 'react-router-dom';
 export default function Home(){useEffect(()=>initHome(),[]);return <>
 
 <section id={"home"} className={"full"} aria-labelledby={"hero-h"}>
 <div className={"media"} aria-hidden={"true"}><img src={"/frames/hero/001.webp"} alt={""} /><canvas id={"hcv"}></canvas></div>
 <div className={"shade"} aria-hidden={"true"}></div>
 <div className={"wrapx hero-copy"}>
-<div className={"eyebrow"}>Enterprise hardware · Verified supply</div>
+<div className={"eyebrow"}>Enterprise IT, delivered</div>
 <div className={"chapters"}>
-<div><h1 id={"hero-h"}>Built for scale.<br /><em>Delivered with certainty.</em></h1><p className={"lede"}>Genuine servers, networking equipment, workstations and laptops. Sourced with precision and delivered for enterprise teams.</p></div>
+<div><h1 id={"hero-h"}>Built for scale.<br /><em>Delivered with certainty.</em></h1><p className={"lede"}>Verified hardware, hands-on support and the IT processes behind them, run by one team so your people can focus on the work the technology is for.</p></div>
 <div><p className={"h1"} style={{"margin": "0", "fontFamily": "'Inter Tight',sans-serif", "fontWeight": "600", "letterSpacing": "-.04em", "lineHeight": "1.03"}}>Genuine and<br /><em>verified.</em></p><p className={"lede"}>Every device is authentic, tested and traceable. Our engineers confirm every unit is genuine and to spec.</p></div>
 <div><p className={"h1"} style={{"margin": "0", "fontFamily": "'Inter Tight',sans-serif", "fontWeight": "600", "letterSpacing": "-.04em", "lineHeight": "1.03"}}>From order<br /><em>to rack.</em></p><p className={"lede"}>Sourcing, setup, delivery and support in one place. One accountable team from purchase order to production.</p></div>
 </div>
-<div className={"actions"}><a className={"btn primary"} href={"#contact"}>Request equipment</a><a className={"btn secondary"} href={"#equipment"}>View equipment</a></div>
+<div className={"actions"}><Link className={"btn primary"} to={"/contact/"}>Get a quote</Link><Link className={"btn secondary"} to={"/services/"}>Explore services</Link></div>
 </div>
 <div className={"hud"}><div className={"wrapx"}>
 <div className={"steps-bar"}><div className={"lbl"}><span>Source</span><span>Verify</span><span>Deliver</span></div><div className={"track"}><i id={"heroBar"}></i></div></div>
@@ -21,21 +22,15 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <span className={"counter"}>01 / 06</span>
 </section>
 
-<section id={"partners"} className={"band deco-band"} aria-label={"Partners and key numbers"}>
+<section id={"partners"} className={"band deco-band"} aria-label={"What we do"}>
 <div className={"deco"} aria-hidden={"true"}><div className={"dots"}></div><div className={"glow"} style={{"left": "-8%", "top": "10%"}}></div></div>
 <div className={"wrapx"}>
-<p className={"band-title reveal"}>Sourcing from the brands that power the world's biggest tech teams</p>
-<div className={"marquee"} aria-label={"Brands we source from"}>
-<div className={"mq-track"}>
-<span>Dell</span><span>HPE</span><span>Cisco</span><span>Lenovo</span><span>NVIDIA</span><span>Microsoft</span><span>Apple</span>
-<span aria-hidden={"true"}>Dell</span><span aria-hidden={"true"}>HPE</span><span aria-hidden={"true"}>Cisco</span><span aria-hidden={"true"}>Lenovo</span><span aria-hidden={"true"}>NVIDIA</span><span aria-hidden={"true"}>Microsoft</span><span aria-hidden={"true"}>Apple</span>
-</div>
-</div>
-<div className={"stats"}>
-<div className={"stat"}><i></i><b className={"chrome"}>250+</b><span>Enterprise clients</span></div>
-<div className={"stat"}><i></i><b className={"chrome"}>12k</b><span>Products available</span></div>
-<div className={"stat"}><i></i><b className={"chrome"}>48h</b><span>Average deployment</span></div>
-<div className={"stat"}><i></i><b className={"chrome"}>100%</b><span>Verified hardware</span></div>
+<p className={"band-title reveal"}>Sourcing through authorised manufacturer and distributor channels.</p>
+<div className={"head reveal svc-head"}><div><div className={"eyebrow"}>What we do</div><h2>Three services.<br /><em>One accountable partner.</em></h2></div></div>
+<div className={"stats svc-cards"}>
+<div className={"stat"}><i></i><b className={"chrome"}>01</b><h3>IT Hardware Outsourcing</h3><span>We source, verify, configure and deliver enterprise hardware, ready to use on day one.</span><Link to={"/services/it-hardware-outsourcing/"}>Explore hardware outsourcing →</Link></div>
+<div className={"stat"}><i></i><b className={"chrome"}>02</b><h3>Technology Support</h3><span>Help desk, on-site engineers and warranty handling that keep your people and systems running.</span><Link to={"/services/technology-support/"}>Explore technology support →</Link></div>
+<div className={"stat"}><i></i><b className={"chrome"}>03</b><h3>Business Process Services</h3><span>Asset registers, vendor renewals and onboarding kits, managed and reported every month.</span><Link to={"/services/business-process-services/"}>Explore business process services →</Link></div>
 </div>
 </div>
 </section>
@@ -55,15 +50,16 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <section id={"about"} aria-labelledby={"about-h"}>
 <div className={"wrapx about-grid"}>
 <div className={"box"} id={"aboutCopy"}>
-<div className={"eyebrow"}>About RealDeal IT</div>
-<h2 id={"about-h"}>The real deal,<br /><em>from order to rack.</em></h2>
-<p className={"lede"}>RealDeal IT is the hardware partner technology teams rely on when timelines are tight and stakes are high. We source genuine equipment from leading manufacturers, verify every unit and deliver it ready to deploy.</p>
+<div className={"eyebrow"}>Why RealDeal IT</div>
+<h2 id={"about-h"}>Fewer vendors.<br /><em>Fewer surprises.</em></h2>
+<p className={"lede"}>RealDeal IT is the partner technology teams rely on when timelines are tight and the stakes are high.</p>
 <div className={"points"}>
-<div><i></i><span><b>Genuine and verified.</b> Every device is authentic, tested and traceable.</span></div>
-<div><i></i><span><b>Enterprise scale.</b> From ten laptops to full data center build-outs.</span></div>
-<div><i></i><span><b>One accountable team.</b> Sourcing, setup, delivery and support in one place.</span></div>
+<div><i></i><span><b>Speed.</b> Quotes within one business day, deployments in days, not weeks.</span></div>
+<div><i></i><span><b>Savings.</b> Volume pricing and consolidated orders that lower total cost.</span></div>
+<div><i></i><span><b>Verified hardware.</b> Genuine, traceable equipment, checked before it leaves us.</span></div>
+<div><i></i><span><b>One accountable team.</b> One contact from first quote to final support ticket.</span></div>
 </div>
-<div className={"actions"}><a className={"btn secondary"} href={"/about/"}>Why RealDeal IT</a></div>
+<div className={"actions"}><Link className={"btn secondary"} to={"/about/"}>About RealDeal IT</Link></div>
 </div>
 <div className={"about-frame"} id={"aboutFrame"}>
 <img id={"aA"} src={"/img/dock.webp"} alt={"Shrink-wrapped pallet of IT equipment beside a delivery van"} />
@@ -82,17 +78,19 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <div className={"shot"} data-seq={"technician"}><img src={"/img/technician.webp"} alt={"Engineer testing an open server with a multimeter"} /><canvas></canvas></div>
 <div className={"shot"} data-seq={"ram"}><img src={"/img/ram.webp"} alt={"Gloved hand fitting a memory module beside CPU heatsinks"} /><canvas></canvas></div>
 <div className={"shot"} data-seq={"packing"}><img src={"/img/packing.webp"} alt={"Server packed into a foam-lined box for delivery"} /><canvas></canvas></div>
-<span className={"cap"} id={"cap"}>Step 1 of 4 · Source</span>
+<div className={"shot"}><img src={"/img/support.webp"} alt={"Support desk with dual monitors and a headset"} /></div>
+<span className={"cap"} id={"cap"}>Step 1 of 5 · Source</span>
 </div>
 <div>
-<div className={"eyebrow"}>Services &amp; IT support</div>
-<h2 id={"svc-h"}>From purchase order<br /><em>to production.</em></h2>
-<p className={"lede"}>One partner for every step, so your team can focus on what the hardware is for.</p>
+<div className={"eyebrow"}>How it works</div>
+<h2 id={"svc-h"}>From request to running,<br /><em>in five steps.</em></h2>
+<p className={"lede"}>One team for every step, from the first request to the support ticket after go-live.</p>
 <div className={"steps"} id={"steps"}>
-<div className={"on"}><b>Source</b><span>The right hardware at the right price, even when supply is tight.</span></div>
-<div><b>Verify</b><span>Our engineers confirm every unit is genuine and to spec.</span></div>
-<div><b>Configure</b><span>Imaging, setup and integration, so devices arrive ready to use.</span></div>
-<div><b>Deliver &amp; support</b><span>On-time delivery, installation and ongoing 24/7 IT support.</span></div>
+<div className={"on"}><b>Source</b><span>We find the right hardware at the right price, even when supply is tight.</span></div>
+<div><b>Verify</b><span>Every unit is checked for authenticity and condition, then serial-logged.</span></div>
+<div><b>Configure</b><span>BIOS, firmware, images and asset tags applied to your standard.</span></div>
+<div><b>Deliver</b><span>Staged, tracked shipments to every site, office or home.</span></div>
+<div><b>Support</b><span>Help desk, on-site engineers and warranty handling once it is live.</span></div>
 </div>
 </div>
 </div>
@@ -121,19 +119,15 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <section id={"industries"} className={"band deco-band"} aria-label={"Industries we serve"}>
 <div className={"deco"} aria-hidden={"true"}><div className={"dots"}></div><div className={"glow"} style={{"left": "30%", "top": "30%"}}></div></div>
 <div className={"wrapx"}>
-<div className={"center-head reveal"}><div className={"eyebrow"}>Industries</div><h3>Trusted where<br /><em>performance matters.</em></h3></div>
+<div className={"center-head reveal"}><div className={"eyebrow"}>Industries</div><h3>Trusted where<br /><em>performance matters.</em></h3><p className={"lede"}>Hardware and services shaped around the pace, scale and compliance needs of your sector.</p></div>
 <div className={"industries"}>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M14 9h5a1 1 0 0 1 1 1v11M8 8h2M8 12h2M8 16h2M3 21h18"}></path></svg></span><b>Big tech</b><span>Large-scale rollouts and data center supply on tight timelines.</span></div>
+<div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"}></path></svg></span><b>SaaS</b><span>Developer workstations and reliable infrastructure.</span></div>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><rect x={"6"} y={"6"} width={"12"} height={"12"} rx={"2"}></rect><path d={"M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M10 10h4v4h-4z"}></path></svg></span><b>AI &amp; research</b><span>GPU servers and high-performance compute for AI workloads.</span></div>
-<div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"}></path></svg></span><b>SaaS &amp; software</b><span>Developer workstations and reliable infrastructure.</span></div>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"}></path></svg></span><b>Finance</b><span>Secure, compliant hardware with full traceability.</span></div>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M3 12h4l2-5 4 10 2-5h6"}></path></svg></span><b>Healthcare</b><span>Dependable devices and infrastructure for critical systems.</span></div>
 </div>
-<figure className={"quote reveal"}>
-<span className={"qmark"} aria-hidden={"true"}>“</span>
-<blockquote>RealDeal IT sourced, imaged and delivered 400 laptops to our three new offices in under two weeks. Every unit arrived tested, tagged and ready to hand out on day one.</blockquote>
-<figcaption><span className={"avatar"} aria-hidden={"true"}>DR</span><span><b>Daniel Reyes</b><br />IT Director, Northfield Analytics</span></figcaption>
-</figure>
+<div className={"actions reveal"} style={{"justifyContent": "center", "marginTop": "40px"}}><Link className={"btn secondary"} to={"/industries/"}>See all industries →</Link></div>
 </div>
 </section>
 
@@ -143,8 +137,8 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <div className={"wrapx ct-grid"}>
 <div className={"ct-copy"}>
 <div className={"eyebrow"}>Let's talk</div>
-<h2 id={"ct-h"}>Ready for hardware<br /><em>you can count on?</em></h2>
-<p className={"lede"}>Tell us what you need. Our team will come back with options, pricing and timelines within 24 hours.</p>
+<h2 id={"ct-h"}>Ready for technology<br /><em>you can count on?</em></h2>
+<p className={"lede"}>Tell us what you need. Our team will come back with options, pricing and timelines within one business day.</p>
 <ul className={"ct-list"}>
 <li><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"}></path></svg></span><span><small>Phone</small>+1 (555) 014-2290</span></li>
 <li><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><rect x={"3"} y={"5"} width={"18"} height={"14"} rx={"2"}></rect><path d={"M3 7l9 6 9-6"}></path></svg></span><span><small>Email</small>hello@realdealit.com</span></li>

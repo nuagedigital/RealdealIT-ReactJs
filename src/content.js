@@ -18,6 +18,9 @@ export const SEO = {
   '/partners': ['Technology Partners | Authorised Sourcing | RealDeal IT', 'RealDeal IT sources through authorised manufacturer and distributor channels, so every product is genuine, warrantied and fully supported.'],
   '/about': ['About RealDeal IT | Your Enterprise Hardware & IT Partner', 'RealDeal IT is the hardware, support and IT operations partner technology teams rely on when timelines are tight and the stakes are high.'],
   '/faqs': ['FAQs | Ordering, Shipping, Warranty & Support | RealDeal IT', 'Answers to common questions about ordering hardware, lead times, warranty, returns, support and payments with RealDeal IT.'],
+  '/privacy-policy': ['Privacy Policy | RealDeal IT', 'How RealDeal IT collects, uses and protects the information you share with us.'],
+  '/terms': ['Terms & Conditions | RealDeal IT', 'The terms that apply when you use the RealDeal IT website and our services.'],
+  '/return-warranty-policy': ['Return & Warranty Policy | RealDeal IT', 'How returns, replacements and warranty claims work for products supplied by RealDeal IT.'],
   '/contact': ['Contact RealDeal IT | Get a Quote', 'Tell us what you need. RealDeal IT replies within one business day with options, pricing and timelines for hardware, support or IT services.'],
 };
 
@@ -231,4 +234,44 @@ export const CONTACT = {
   message: ['Message', 'Tell us about your project, specs or questions'],
   submit: 'Send request',
   note: 'We reply within one business day. Your details are only used to respond to your request.',
+};
+
+// Legal pages: client starter drafts (subject to legal review). Facts still to be confirmed by the client
+// (registered company name, day counts, fee percentages, jurisdiction, cookie tools) are not stated.
+export const LEGAL_UPDATED = 'December 4, 2026';
+export const LEGAL = {
+  'Privacy Policy': {
+    intro: 'How RealDeal IT collects, uses and protects the information you share with us.',
+    items: c => [
+      ['Who we are', `RealDeal IT, ${c.address}, ${c.city}, is responsible for the personal data collected through this website.`],
+      ['Information we collect', 'Details you submit through our forms (name, company, email, phone, message) and basic usage data collected through cookies and analytics.'],
+      ['How we use it', 'To respond to your requests, prepare quotes, deliver our services and improve our website. We do not sell your data.'],
+      ['Sharing', 'Only with service providers who help us run our business (for example hosting, email and shipping), under confidentiality obligations.'],
+      ['Retention', 'We keep your data only as long as needed for the purpose it was collected or as required by law.'],
+      ['Your rights', `You can ask to access, correct or delete your data by emailing ${c.email}.`],
+      ['Contact', `Questions about this policy: ${c.email}.`],
+    ],
+  },
+  'Terms & Conditions': {
+    intro: 'The terms that apply when you use the RealDeal IT website and our services.',
+    items: c => [
+      ['Use of this website', 'Content is for general information. Do not misuse the site or attempt to access it without permission.'],
+      ['Quotes and orders', 'Quotes are valid for the period stated on each quote. Orders are confirmed in writing and governed by the agreed quote.'],
+      ['Pricing and payment', 'Prices exclude taxes and shipping unless stated. Payment terms are set out on each quote or invoice.'],
+      ['Delivery', 'Delivery dates are estimates based on stock and configuration work. We will tell you promptly about any delay.'],
+      ['Warranty', 'Products carry the manufacturer’s warranty. See our Return & Warranty Policy.'],
+      ['Contact', `Questions about these terms: ${c.email}.`],
+    ],
+  },
+  'Return & Warranty Policy': {
+    intro: 'How returns, replacements and warranty claims work for products supplied by RealDeal IT.',
+    items: c => [
+      ['Manufacturer warranty', 'Products supplied through authorised channels carry the full manufacturer warranty. We manage claims on your behalf.'],
+      ['Dead on arrival', 'Report faulty or damaged items promptly after delivery, within the period stated on your order confirmation, and we will arrange a replacement.'],
+      ['Returns', 'Unopened, non-configured items may be returned within the period stated on your order confirmation, subject to a restocking fee. Configured or custom-built items cannot be returned unless faulty.'],
+      ['How to request a return', `Email ${c.email} with your order number and serial numbers. Do not ship items back without a return authorisation number.`],
+      ['Refunds', 'Approved refunds are issued to the original payment method once we have received and checked the items.'],
+      ['Contact', `${c.email} · ${c.phone}`],
+    ],
+  },
 };

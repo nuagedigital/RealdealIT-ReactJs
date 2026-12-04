@@ -103,19 +103,19 @@ export function initHome(){const reduced=matchMedia('(prefers-reduced-motion: re
 
     // 04 SERVICES: pinned; each step wipes in its clip and plays it through
     const shotEls = gsap.utils.toArray('.frame .shot'), steps = gsap.utils.toArray('#steps>div'), cap = document.getElementById('cap');
-    const shotSeqs = shotEls.map(el => makeSeq(el.dataset.seq, el.querySelector('canvas')));
-    near('#services', shotSeqs);
-    const names = ['Source', 'Verify', 'Configure', 'Deliver & support']; let cur = 0;
-    // Pinned for 4 viewport heights so every step (and its clip) gets its own stretch of scroll.
+    const shotSeqs = shotEls.map(el => el.dataset.seq ? makeSeq(el.dataset.seq, el.querySelector('canvas')) : null);
+    near('#services', shotSeqs.filter(Boolean));
+    const names = ['Source', 'Verify', 'Configure', 'Deliver', 'Support']; let cur = 0;
+    // Pinned for one viewport height per step so every step (and its clip) gets its own stretch of scroll.
     // Step i owns timeline time [i, i+1); the label follows the timeline time, so it always matches the visible photo.
-    const setStep = i => { if (i === cur) return; cur = i; steps.forEach((el, k) => el.classList.toggle('on', k === i)); cap.textContent = `Step ${i + 1} of 4 · ${names[i]}`; };
+    const setStep = i => { if (i === cur) return; cur = i; steps.forEach((el, k) => el.classList.toggle('on', k === i)); cap.textContent = `Step ${i + 1} of ${names.length} · ${names[i]}`; };
     const svc = gsap.timeline({ defaults: { ease: 'none' },
       onUpdate: () => setStep(Math.max(0, Math.min(shotEls.length - 1, Math.floor(svc.time() + .05)))),
-      scrollTrigger: { trigger: '#services', start: 'top top', end: () => '+=' + Math.round(innerHeight * 4), pin: true, pinSpacing: true, scrub: 1.2, anticipatePin: 1, invalidateOnRefresh: true } });
+      scrollTrigger: { trigger: '#services', start: 'top top', end: () => '+=' + Math.round(innerHeight * shotEls.length), pin: true, pinSpacing: true, scrub: 1.2, anticipatePin: 1, invalidateOnRefresh: true } });
     shotEls.forEach((el, i) => {
       const t0 = i === 0 ? 0 : i - .35;
-      svc.fromTo(el, { scale: 1.06 }, { scale: 1, duration: 1.1 }, t0)
-         .to(shotSeqs[i], { p: 1, duration: i === 0 ? 1 : 1.3, onUpdate: shotSeqs[i].draw }, t0);
+      svc.fromTo(el, { scale: 1.06 }, { scale: 1, duration: 1.1 }, t0);
+      if (shotSeqs[i]) svc.to(shotSeqs[i], { p: 1, duration: i === 0 ? 1 : 1.3, onUpdate: shotSeqs[i].draw }, t0);
       if (i) svc.fromTo(el, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: .6, ease: 'power2.inOut' }, t0);
     });
     // hold on the last step before the section releases
