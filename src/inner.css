@@ -57,3 +57,19 @@ header#hdr{padding:0;display:block}.header-shell{width:min(1380px,100%);height:1
 .case-body .btn{justify-self:start;margin-top:0!important}
 @media(max-width:900px){.case-hl{grid-template-columns:1fr}.case-media{min-height:260px}}
 @media(max-width:520px){.case-stats{grid-template-columns:1fr}.case-story div{grid-template-columns:1fr;gap:4px}}
+
+/* Approved copy additions (same tokens and components as the rest of the inner pages) */
+.rd-card p.covers{font-size:14px;line-height:1.6;color:var(--ice-text)}
+.rd-card p.covers b{color:#fff;font-weight:600}
+.process p{margin:8px 0 0;font-size:14.5px;line-height:1.55;color:var(--body)}
+.inner-main .section.dark .lead+.process{margin-top:28px}
+.ind-copy{margin:0;display:grid;gap:14px}
+.ind-copy dt{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--ice-text);margin-bottom:4px}
+.ind-copy dd{margin:0;color:var(--body);line-height:1.6}
+.cta-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.inner-main .section .cta-actions .btn{margin-top:0}
+.form-intro{margin:-12px 0 24px}
+.form-note{margin:0;font-size:13.5px;color:var(--ice-text)}
+.lead.story{max-width:860px}
+.lead.story+.lead.story{margin-top:16px}
+@media(max-width:1040px){.grid.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
