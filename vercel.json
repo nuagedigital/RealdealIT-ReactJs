@@ -1,1 +1,1 @@
-{"rewrites":[{"source":"/((?!assets/|img/|frames/|clips/|vendor/).*)","destination":"/index.html"}]}
+{"rewrites":[{"source":"/((?!api/|assets/|img/|frames/|clips/|vendor/).*)","destination":"/index.html"}]}
