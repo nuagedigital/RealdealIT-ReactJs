@@ -234,6 +234,9 @@ export const CONTACT = {
   message: ['Message', 'Tell us about your project, specs or questions'],
   submit: 'Send request',
   note: 'We reply within one business day. Your details are only used to respond to your request.',
+  sending: 'Sending…',
+  success: 'Thanks, your request is in. A member of our team will contact you within one business day.',
+  error: email => `Something went wrong. Please try again or email us at ${email}.`,
 };
 
 // Legal pages: client starter drafts (subject to legal review). Facts still to be confirmed by the client

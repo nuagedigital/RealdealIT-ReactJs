@@ -156,6 +156,7 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <label>What do you need?<select name={"need"}><option>Servers &amp; AI systems</option><option>Networking</option><option>Storage &amp; backup</option><option>Laptops &amp; workstations</option><option>Services &amp; IT support</option><option>Other</option></select></label>
 <label>Quantity / timeline<input name={"timeline"} placeholder={"200 laptops by March"} /></label>
 <label className={"full-col"}>Message<textarea name={"message"} placeholder={"Specs, locations, anything we should know"}></textarea></label>
+<label className={"hp"} aria-hidden={"true"}>Website<input name={"website"} tabIndex={"-1"} autoComplete={"off"} /></label>
 <p className={"err"} id={"err"} role={"alert"}></p>
 <button className={"btn primary"} type={"submit"}>Get a quote</button>
 </form>

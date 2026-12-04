@@ -1,16 +1,19 @@
+import { submitQuote } from './submitQuote';
 export function initHome(){const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const gsap=window.gsap,ScrollTrigger=window.ScrollTrigger;const observers=[],listeners=[],urls=[];let active=true;const listen=(n,f)=>{window.addEventListener(n,f);listeners.push([n,f]);};const context=gsap?.context(()=>{
-  // quote form (validates, then opens a pre-filled email)
-  const form = document.getElementById('quote'), err = document.getElementById('err');
-  form.addEventListener('input', () => { err.textContent = ''; });
-  form.addEventListener('submit', e => {
+  // quote form: validates, then sends the request to /api/contact (emailed to the sales inbox)
+  const form = document.getElementById('quote'), err = document.getElementById('err'), btn = form.querySelector('button[type=submit]');
+  const say = (msg, ok) => { err.style.color = ok ? '#7BE6A2' : ''; err.textContent = msg; };
+  form.addEventListener('input', () => { if (!btn.disabled) say(''); });
+  form.addEventListener('submit', async e => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(form));
-    if (!d.name.trim() || !d.company.trim()) { err.textContent = 'Please add your name and company.'; return; }
-    if (!/^\S+@\S+\.\S+$/.test(d.email)) { err.textContent = 'Please enter a valid work email.'; return; }
-    const body = `Name: ${d.name}\nCompany: ${d.company}\nEmail: ${d.email}\nPhone: ${d.phone}\nNeed: ${d.need}\nQuantity / timeline: ${d.timeline}\n\n${d.message}`;
-    err.style.color = '#7BE6A2';
-    err.textContent = 'Opening your email app. If nothing opens, write to hello@realdealit.com.';
-    location.href = `mailto:hello@realdealit.com?subject=${encodeURIComponent('Quote request: ' + d.need)}&body=${encodeURIComponent(body)}`;
+    if (!d.name.trim() || !d.company.trim()) { say('Please add your name and company.'); return; }
+    if (!/^\S+@\S+\.\S+$/.test(d.email)) { say('Please enter a valid work email.'); return; }
+    btn.disabled = true; const label = btn.textContent; btn.textContent = 'Sending…'; say('');
+    const r = await submitQuote({ name: d.name, company: d.company, email: d.email, phone: d.phone, service: d.need, quantity: d.timeline, message: d.message, website: d.website, source: 'Homepage' });
+    btn.disabled = false; btn.textContent = label;
+    if (r.ok) { form.reset(); say('Thanks, your request is in. A member of our team will contact you within one business day.', true); }
+    else say('Something went wrong. Please try again or email us at hello@realdealit.com.');
   });
 
   if (window.gsap && !reduced && matchMedia('(min-width: 761px)').matches) {
