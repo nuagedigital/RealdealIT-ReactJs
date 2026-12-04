@@ -130,4 +130,12 @@ header#hdr{padding:0;display:block}.header-shell{width:min(1380px,100%);height:1
 .crumbs li+li:before{content:"/";color:#7FA6D8}
 .crumbs a{color:var(--ice-text)}.crumbs a:hover{color:#fff}
 .crumbs [aria-current]{color:#fff}
-.lead.sub-overview{max-width:860px}
+.inner-main .sub-overview{align-items:center}
+.sub-photo{margin:0;border-radius:18px;overflow:hidden;border:1px solid #acc8ff2e;box-shadow:0 30px 70px #0008}
+.sub-photo img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.sub-photo:hover img{transform:scale(1.03)}
+.rel-card{overflow:hidden}
+.rd-card.rel-card .rel-photo{display:block;margin:-28px -28px 20px;aspect-ratio:16/9;overflow:hidden;border-bottom:1px solid #acc8ff2e}
+.rel-card .rel-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.rel-card:hover .rel-photo img{transform:scale(1.04)}
+@media(max-width:650px){.rd-card.rel-card .rel-photo{margin:-22px -22px 18px}}
