@@ -161,3 +161,6 @@ header#hdr{padding:0;display:block}.header-shell{width:min(1380px,100%);height:1
 .inner-main .rd-card p{margin:0 0 16px}
 .inner-main .rd-card p:last-of-type{margin-bottom:0}
 .inner-main .rd-card > a:last-child{padding-top:18px}
+/* About: numbers read as figures */
+.rd-stat strong{display:block;font:600 clamp(32px,3vw,46px)/1.1 'Inter Tight',sans-serif;letter-spacing:-.03em;color:#fff}
+.rd-stat p{margin:8px 0 0}

@@ -1,8 +1,7 @@
 // Sub-service pages (14): approved copy from the client's "service page copies" deck, Dec 2026.
 // Each page uses the same template (see SubService in main.jsx).
-// Facts the client still has to confirm ([brackets] in the deck) are left out: those cards and FAQs are omitted
-// until confirmed, and two sentences were shortened so they make no unconfirmed claim
-// (ITAD "Certified data sanitisation" card, Maintenance & Warranty "What happens when a warranty expires?").
+// Lines the client still has to confirm are shown as [bracketed] placeholders, exactly as written in the copy
+// (per the 5 Dec 2026 missing-content QA). Replace them when the client sends final text.
 
 export const SUBSERVICES = [
  {
@@ -270,6 +269,10 @@ export const SUBSERVICES = [
    [
     "Burn-in testing",
     "Devices run under load before they ship."
+   ],
+   [
+    "Enrolment",
+    "[Confirm: device management enrolment, if offered.]"
    ]
   ],
   "steps": [
@@ -376,6 +379,14 @@ export const SUBSERVICES = [
    [
     "Home delivery",
     "Devices shipped straight to remote employees."
+   ],
+   [
+    "Shipping paperwork",
+    "[Confirm: customs and export documents for international shipments.]"
+   ],
+   [
+    "Secure storage",
+    "[Confirm: holding stock until your sites are ready.]"
    ]
   ],
   "steps": [
@@ -440,8 +451,16 @@ export const SUBSERVICES = [
   ],
   "faqs": [
    [
+    "Do you ship internationally?",
+    "[Confirm countries covered.]"
+   ],
+   [
     "Can you deliver to employees’ homes?",
     "Yes. We can ship devices directly to remote staff."
+   ],
+   [
+    "Can you hold stock until our site is ready?",
+    "[Confirm storage option and any fees.]"
    ]
   ]
  },
@@ -549,6 +568,10 @@ export const SUBSERVICES = [
    ]
   ],
   "faqs": [
+   [
+    "Which locations do your engineers cover?",
+    "[Confirm regions covered.]"
+   ],
    [
     "Can you work outside office hours?",
     "Yes. We can schedule installs in the evening or at weekends to avoid disruption."
@@ -672,6 +695,10 @@ export const SUBSERVICES = [
     "Yes. You receive a certificate for every serial number."
    ],
    [
+    "Is there a minimum quantity for collection?",
+    "[Confirm minimum, if any.]"
+   ],
+   [
     "Can I get money back for old equipment?",
     "Yes, where equipment has resale value. We share the credit on your report."
    ]
@@ -706,6 +733,10 @@ export const SUBSERVICES = [
    [
     "Escalation",
     "Clear hand-off to on-site engineers or your internal team."
+   ],
+   [
+    "Response times",
+    "[Confirm response time targets by priority.]"
    ],
    [
     "Monthly reporting",
@@ -777,6 +808,10 @@ export const SUBSERVICES = [
    ]
   ],
   "faqs": [
+   [
+    "Is the help desk really 24/7?",
+    "[Confirm hours and languages covered.]"
+   ],
    [
     "Can you support hardware you did not supply?",
     "Yes. We review it first, then add it to your support plan."
@@ -888,6 +923,14 @@ export const SUBSERVICES = [
   ],
   "faqs": [
    [
+    "Which areas do you cover?",
+    "[Confirm regions and cities covered.]"
+   ],
+   [
+    "How fast can an engineer arrive?",
+    "[Confirm on-site response times.]"
+   ],
+   [
     "Can we book regular visits?",
     "Yes. Scheduled on-site days are available."
    ]
@@ -920,8 +963,16 @@ export const SUBSERVICES = [
     "Faulty hardware repaired or replaced."
    ],
    [
+    "Advance replacement",
+    "[Confirm: replacement shipped before the faulty unit returns.]"
+   ],
+   [
     "Preventive maintenance",
     "Scheduled checks to catch issues early."
+   ],
+   [
+    "Extended cover",
+    "[Confirm: post-warranty support options.]"
    ]
   ],
   "steps": [
@@ -992,6 +1043,10 @@ export const SUBSERVICES = [
    [
     "What happens when a warranty expires?",
     "We flag it ahead of time, so you can plan what comes next."
+   ],
+   [
+    "How long do repairs take?",
+    "[Confirm typical repair and replacement times.]"
    ]
   ]
  },
@@ -1020,6 +1075,14 @@ export const SUBSERVICES = [
    [
     "Device management",
     "Settings, security policies and software deployed centrally."
+   ],
+   [
+    "Backup checks",
+    "[Confirm: backup monitoring, if offered.]"
+   ],
+   [
+    "Security basics",
+    "[Confirm: antivirus, endpoint protection or similar, if offered.]"
    ],
    [
     "Monthly reviews",
@@ -1128,6 +1191,10 @@ export const SUBSERVICES = [
     "New, moved, repaired and retired devices kept current."
    ],
    [
+    "Audits",
+    "[Confirm: periodic checks of the register against devices.]"
+   ],
+   [
     "Refresh planning",
     "Forecasts of what needs replacing and when."
    ]
@@ -1193,6 +1260,10 @@ export const SUBSERVICES = [
    ]
   ],
   "faqs": [
+   [
+    "Do we need special software?",
+    "[Confirm: whether RealDeal IT provides the tool or works in the client’s system.]"
+   ],
    [
     "Can you start from our existing spreadsheets?",
     "Yes. We clean up and merge what you already have."
@@ -1299,6 +1370,10 @@ export const SUBSERVICES = [
    ]
   ],
   "faqs": [
+   [
+    "Do you negotiate with vendors for us?",
+    "[Confirm: whether RealDeal IT negotiates or only advises.]"
+   ],
    [
     "Do you track software licences too?",
     "Yes, alongside hardware warranties and support contracts."
@@ -1410,6 +1485,10 @@ export const SUBSERVICES = [
   ],
   "faqs": [
    [
+    "How much notice do you need for a new starter?",
+    "[Confirm lead time, e.g. 5 business days.]"
+   ],
+   [
     "Can you collect devices from remote employees?",
     "Yes. We arrange collection from their home."
    ],
@@ -1448,6 +1527,10 @@ export const SUBSERVICES = [
    [
     "Support insights",
     "Ticket trends and recurring issues."
+   ],
+   [
+    "Custom dashboards",
+    "[Confirm: whether dashboards are offered.]"
    ]
   ],
   "steps": [
@@ -1511,6 +1594,10 @@ export const SUBSERVICES = [
    ]
   ],
   "faqs": [
+   [
+    "What format are the reports in?",
+    "[Confirm: PDF, spreadsheet or dashboard.]"
+   ],
    [
     "Can reports be split by department or location?",
     "Yes. We set up the breakdown you need."

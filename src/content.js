@@ -5,7 +5,7 @@
 export const SHOW = {
   caseHighlight: false, // Industries: hide until an approved case study is received
   partnerLogos: false,  // Partners: hide the logo grid until partnerships are confirmed
-  aboutNumbers: false,  // About: hide until the client confirms the figures
+  aboutNumbers: true,   // About: shown with [placeholder] figures until the client confirms them
 };
 
 export const SEO = {
@@ -179,7 +179,7 @@ export const ABOUT = {
     ['Our values', 'Honesty in every quote. Genuine hardware only. Ownership of every outcome.'],
     ['Our approach', 'One accountable team, clear timelines and regular reporting, so you always know where things stand.'],
   ],
-  numbers: [['100%', 'Verified hardware']],
+  numbers: [['[00]+', 'Enterprise clients'], ['[00]k', 'Products available'], ['[00] days', 'Average deployment time'], ['100%', 'Verified hardware']],
   why: [
     ['Speed', 'Quotes within one business day, deployments in days.'],
     ['Savings', 'Volume pricing and fewer vendors to manage.'],
@@ -214,6 +214,7 @@ export const FAQS = {
     ['Payments', [
       // Accepted payment methods and business credit terms are still to be confirmed by the client.
       ['What payment options are available?', 'Payment terms are confirmed on your quote.'],
+      ['Do you offer credit terms for businesses?', '[Confirm: e.g. net 30 for approved accounts.]'],
       ['Will I receive a single invoice for mixed orders?', 'Yes. One order, one invoice, even when it includes products from several manufacturers.'],
     ]],
   ],
@@ -263,6 +264,8 @@ export const LEGAL = {
       ['Pricing and payment', 'Prices exclude taxes and shipping unless stated. Payment terms are set out on each quote or invoice.'],
       ['Delivery', 'Delivery dates are estimates based on stock and configuration work. We will tell you promptly about any delay.'],
       ['Warranty', 'Products carry the manufacturer’s warranty. See our Return & Warranty Policy.'],
+      ['Limitation of liability', '[To be written by legal advisor.]'],
+      ['Governing law', 'These terms are governed by the laws of [Jurisdiction].'],
       ['Contact', `Questions about these terms: ${c.email}.`],
     ],
   },
