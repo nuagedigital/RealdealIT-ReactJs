@@ -112,7 +112,7 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <a className={"tile t-wide"} href={"#contact"}><img src={"/img/aisle.webp"} alt={"Data center aisle with server racks"} loading={"lazy"} /><span className={"tag"}>Infrastructure</span><span className={"go"}><svg width={"18"} height={"18"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M7 17L17 7M8 7h9v9"}></path></svg></span><div className={"txt"}><b>Power &amp; racks</b><span>UPS, PDUs, racks and cooling.</span></div></a>
 <a className={"tile t-wide"} href={"#contact"}><img src={"/img/support.webp"} alt={"Desk with dual monitors and a headset"} loading={"lazy"} /><span className={"tag"}>Workplace</span><span className={"go"}><svg width={"18"} height={"18"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"2"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M7 17L17 7M8 7h9v9"}></path></svg></span><div className={"txt"}><b>Accessories &amp; AV</b><span>Monitors, peripherals and meeting rooms.</span></div></a>
 </div>
-<div className={"actions reveal"} style={{"justifyContent": "center", "marginTop": "44px"}}><a className={"btn primary"} href={"#contact"}>Request equipment</a><a className={"btn secondary"} href={"#contact"}>View full catalog</a></div>
+<div className={"actions reveal eq-actions"}><a className={"btn primary"} href={"#contact"}>Request equipment</a><a className={"btn secondary"} href={"#contact"}>View full catalog</a></div>
 </div>
 </section>
 
@@ -127,7 +127,7 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"}></path></svg></span><b>Finance</b><span>Secure, compliant hardware with full traceability.</span></div>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M3 12h4l2-5 4 10 2-5h6"}></path></svg></span><b>Healthcare</b><span>Dependable devices and infrastructure for critical systems.</span></div>
 </div>
-<div className={"actions reveal"} style={{"justifyContent": "center", "marginTop": "40px"}}><Link className={"btn secondary"} to={"/industries/"}>See all industries →</Link></div>
+<div className={"actions reveal ind-actions"}><Link className={"btn secondary"} to={"/industries/"}>See all industries →</Link></div>
 </div>
 </section>
 

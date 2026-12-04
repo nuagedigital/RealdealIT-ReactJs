@@ -128,7 +128,7 @@ export function initHome(){const reduced=matchMedia('(prefers-reduced-motion: re
     gsap.utils.toArray('.deco .glow').forEach(g => gsap.fromTo(g, { yPercent: 20 }, { yPercent: -20, ease: 'none', scrollTrigger: { trigger: g.closest('section'), start: 'top bottom', end: 'bottom top', scrub: true } }));
 
     // industries + contact
-    gsap.from('.ind', { y: 40, opacity: 0, stagger: .08, duration: .9, ease: 'power3.out', scrollTrigger: { trigger: '.industries', start: 'top 86%' } });
+    gsap.fromTo('.ind', { y: 40, autoAlpha: 0 }, { y: 0, autoAlpha: 1, stagger: .08, duration: .9, ease: 'power3.out', clearProps: 'transform,opacity,visibility', scrollTrigger: { trigger: '.industries', start: 'top 86%' } });
     gsap.fromTo('#ctbg', { yPercent: -8 }, { yPercent: 8, ease: 'none', scrollTrigger: { trigger: '#contact', start: 'top bottom', end: 'bottom top', scrub: true } });
     requestAnimationFrame(() => ScrollTrigger.refresh());
   }
