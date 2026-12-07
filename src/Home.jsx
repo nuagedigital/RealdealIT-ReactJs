@@ -9,7 +9,7 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <div className={"wrapx hero-copy"}>
 <div className={"eyebrow"}>Enterprise IT, delivered</div>
 <div className={"chapters"}>
-<div><h1 id={"hero-h"}>Built for scale.<br /><em>Delivered with certainty.</em></h1><p className={"lede"}>Verified hardware, hands-on support and the IT processes behind them, run by one team so your people can focus on the work the technology is for.</p></div>
+<div><h1 id={"hero-h"}>Built for scale.<br /><em>Delivered with certainty.</em></h1><p className={"lede"}>IT solutions, hands-on support and the processes behind them, run by one team so your people can focus on the work that moves your business forward.</p></div>
 <div><p className={"h1"} style={{"margin": "0", "fontFamily": "'Inter Tight',sans-serif", "fontWeight": "600", "letterSpacing": "-.04em", "lineHeight": "1.03"}}>Genuine and<br /><em>verified.</em></p><p className={"lede"}>Every device is authentic, tested and traceable. Our engineers confirm every unit is genuine and to spec.</p></div>
 <div><p className={"h1"} style={{"margin": "0", "fontFamily": "'Inter Tight',sans-serif", "fontWeight": "600", "letterSpacing": "-.04em", "lineHeight": "1.03"}}>From order<br /><em>to rack.</em></p><p className={"lede"}>Sourcing, setup, delivery and support in one place. One accountable team from purchase order to production.</p></div>
 </div>
@@ -25,10 +25,11 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <section id={"partners"} className={"band deco-band"} aria-label={"What we do"}>
 <div className={"deco"} aria-hidden={"true"}><div className={"dots"}></div><div className={"glow"} style={{"left": "-8%", "top": "10%"}}></div></div>
 <div className={"wrapx"}>
-<p className={"band-title reveal"}>Sourcing through authorised manufacturer and distributor channels.</p>
+<p className={"band-title reveal"}>Built on technology enterprise teams already trust.</p>
+<div className={"logo-strip"} aria-hidden={"true"}><div className={"logo-track"}>{[0,1].map(k=>Array.from({length:8},(_,i)=><span className={"logo-slot"} key={k+"-"+i}></span>))}</div></div>
 <div className={"head reveal svc-head"}><div><div className={"eyebrow"}>What we do</div><h2>Three services.<br /><em>One accountable partner.</em></h2></div></div>
 <div className={"stats svc-cards"}>
-<div className={"stat"}><i></i><b className={"chrome"}>01</b><h3>IT Hardware Outsourcing</h3><span>We source, verify, configure and deliver enterprise hardware, ready to use on day one.</span><Link to={"/services/it-hardware-outsourcing/"}>Explore hardware outsourcing →</Link></div>
+<div className={"stat"}><i></i><b className={"chrome"}>01</b><h3>IT Hardware Outsourcing</h3><span>We plan, configure and deploy the technology your teams run on, ready to use on day one.</span><Link to={"/services/it-hardware-outsourcing/"}>Explore hardware outsourcing →</Link></div>
 <div className={"stat"}><i></i><b className={"chrome"}>02</b><h3>Technology Support</h3><span>Help desk, on-site engineers and warranty handling that keep your people and systems running.</span><Link to={"/services/technology-support/"}>Explore technology support →</Link></div>
 <div className={"stat"}><i></i><b className={"chrome"}>03</b><h3>Business Process Services</h3><span>Asset registers, vendor renewals and onboarding kits, managed and reported every month.</span><Link to={"/services/business-process-services/"}>Explore business process services →</Link></div>
 </div>
@@ -56,7 +57,7 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <div className={"points"}>
 <div><i></i><span><b>Speed.</b> Quotes within one business day, deployments in days, not weeks.</span></div>
 <div><i></i><span><b>Savings.</b> Volume pricing and consolidated orders that lower total cost.</span></div>
-<div><i></i><span><b>Verified hardware.</b> Genuine, traceable equipment, checked before it leaves us.</span></div>
+<div><i></i><span><b>Trusted technology.</b> Every solution tested and documented before it goes live.</span></div>
 <div><i></i><span><b>One accountable team.</b> One contact from first quote to final support ticket.</span></div>
 </div>
 <div className={"actions"}><Link className={"btn secondary"} to={"/about/"}>About RealDeal IT</Link></div>
@@ -79,18 +80,18 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <div className={"shot"} data-seq={"ram"}><img src={"/img/ram.webp"} alt={"Gloved hand fitting a memory module beside CPU heatsinks"} /><canvas></canvas></div>
 <div className={"shot"} data-seq={"packing"}><img src={"/img/packing.webp"} alt={"Server packed into a foam-lined box for delivery"} /><canvas></canvas></div>
 <div className={"shot"}><img src={"/img/support.webp"} alt={"Support desk with dual monitors and a headset"} /></div>
-<span className={"cap"} id={"cap"}>Step 1 of 5 · Source</span>
+<span className={"cap"} id={"cap"}>Step 1 of 5 · Assess</span>
 </div>
 <div>
 <div className={"eyebrow"}>How it works</div>
 <h2 id={"svc-h"}>From request to running,<br /><em>in five steps.</em></h2>
 <p className={"lede"}>One team for every step, from the first request to the support ticket after go-live.</p>
 <div className={"steps"} id={"steps"}>
-<div className={"on"}><b>Source</b><span>We find the right hardware at the right price, even when supply is tight.</span></div>
-<div><b>Verify</b><span>Every unit is checked for authenticity and condition, then serial-logged.</span></div>
-<div><b>Configure</b><span>BIOS, firmware, images and asset tags applied to your standard.</span></div>
-<div><b>Deliver</b><span>Staged, tracked shipments to every site, office or home.</span></div>
+<div className={"on"}><b>Assess</b><span>We learn your goals, your current setup and what success looks like.</span></div>
+<div><b>Design</b><span>We plan the right solution, timeline and budget for your teams.</span></div>
+<div><b>Deploy</b><span>We configure, deliver and install everything, ready to use.</span></div>
 <div><b>Support</b><span>Help desk, on-site engineers and warranty handling once it is live.</span></div>
+<div><b>Optimise</b><span>Regular reviews and reporting that keep your IT improving.</span></div>
 </div>
 </div>
 </div>
@@ -119,7 +120,7 @@ export default function Home(){useEffect(()=>initHome(),[]);return <>
 <section id={"industries"} className={"band deco-band"} aria-label={"Industries we serve"}>
 <div className={"deco"} aria-hidden={"true"}><div className={"dots"}></div><div className={"glow"} style={{"left": "30%", "top": "30%"}}></div></div>
 <div className={"wrapx"}>
-<div className={"center-head reveal"}><div className={"eyebrow"}>Industries</div><h3>Trusted where<br /><em>performance matters.</em></h3><p className={"lede"}>Hardware and services shaped around the pace, scale and compliance needs of your sector.</p></div>
+<div className={"center-head reveal"}><div className={"eyebrow"}>Industries</div><h3>Trusted where<br /><em>performance matters.</em></h3><p className={"lede"}>IT solutions and services shaped around the pace, scale and compliance needs of your sector.</p></div>
 <div className={"industries"}>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M4 21V5a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v16M14 9h5a1 1 0 0 1 1 1v11M8 8h2M8 12h2M8 16h2M3 21h18"}></path></svg></span><b>Big tech</b><span>Large-scale rollouts and data center supply on tight timelines.</span></div>
 <div className={"ind"}><span className={"ic"}><svg width={"24"} height={"24"} viewBox={"0 0 24 24"} fill={"none"} stroke={"currentColor"} strokeWidth={"1.7"} strokeLinecap={"round"} strokeLinejoin={"round"} aria-hidden={"true"}><path d={"M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14"}></path></svg></span><b>SaaS</b><span>Developer workstations and reliable infrastructure.</span></div>
