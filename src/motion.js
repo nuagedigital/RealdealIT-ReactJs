@@ -108,7 +108,7 @@ export function initHome(){const reduced=matchMedia('(prefers-reduced-motion: re
     const shotEls = gsap.utils.toArray('.frame .shot'), steps = gsap.utils.toArray('#steps>div'), cap = document.getElementById('cap');
     const shotSeqs = shotEls.map(el => el.dataset.seq ? makeSeq(el.dataset.seq, el.querySelector('canvas')) : null);
     near('#services', shotSeqs.filter(Boolean));
-    const names = ['Source', 'Verify', 'Configure', 'Deliver', 'Support']; let cur = 0;
+    const names = ['Assess', 'Design', 'Deploy', 'Support', 'Optimise']; let cur = 0;
     // Pinned for one viewport height per step so every step (and its clip) gets its own stretch of scroll.
     // Step i owns timeline time [i, i+1); the label follows the timeline time, so it always matches the visible photo.
     const setStep = i => { if (i === cur) return; cur = i; steps.forEach((el, k) => el.classList.toggle('on', k === i)); cap.textContent = `Step ${i + 1} of ${names.length} · ${names[i]}`; };
