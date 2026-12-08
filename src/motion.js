@@ -1,4 +1,5 @@
 import { submitQuote } from './submitQuote';
+import { track } from './track';
 export function initHome(){const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;const gsap=window.gsap,ScrollTrigger=window.ScrollTrigger;const observers=[],listeners=[],urls=[];let active=true;const listen=(n,f)=>{window.addEventListener(n,f);listeners.push([n,f]);};const context=gsap?.context(()=>{
   // quote form: validates, then sends the request to /api/contact (emailed to the sales inbox)
   const form = document.getElementById('quote'), err = document.getElementById('err'), btn = form.querySelector('button[type=submit]');
@@ -7,8 +8,8 @@ export function initHome(){const reduced=matchMedia('(prefers-reduced-motion: re
   form.addEventListener('submit', async e => {
     e.preventDefault();
     const d = Object.fromEntries(new FormData(form));
-    if (!d.name.trim() || !d.company.trim()) { say('Please add your name and company.'); return; }
-    if (!/^\S+@\S+\.\S+$/.test(d.email)) { say('Please enter a valid work email.'); return; }
+    if (!d.name.trim() || !d.company.trim()) { say('Please add your name and company.'); track('form_error', { form_name: 'Homepage form', form_location: '/', error_message: 'Missing name or company' }); return; }
+    if (!/^\S+@\S+\.\S+$/.test(d.email)) { say('Please enter a valid work email.'); track('form_error', { form_name: 'Homepage form', form_location: '/', error_message: 'Invalid email' }); return; }
     btn.disabled = true; const label = btn.textContent; btn.textContent = 'Sending…'; say('');
     const r = await submitQuote({ name: d.name, company: d.company, email: d.email, phone: d.phone, service: d.need, quantity: d.timeline, message: d.message, website: d.website, source: 'Homepage' });
     btn.disabled = false; btn.textContent = label;
