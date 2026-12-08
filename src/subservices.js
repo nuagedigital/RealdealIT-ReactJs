@@ -7,28 +7,28 @@ export const SUBSERVICES = [
  {
   "url": "/services/it-hardware-outsourcing/sourcing-procurement/",
   "parent": "IT Hardware Outsourcing",
-  "seoTitle": "IT Hardware Sourcing & Procurement | Volume Pricing | RealDeal IT",
-  "meta": "Source servers, networking, laptops and accessories through authorised channels, with volume pricing and alternatives when stock runs short.",
+  "seoTitle": "IT Sourcing & Procurement | Technology Procurement Solutions | RealDeal IT",
+  "meta": "The right technology for every project, procured through trusted channels with clear pricing, tracked lead times and alternatives when supply is tight.",
   "crumb": "Home / Services / IT Hardware Outsourcing / Sourcing & Procurement",
   "eyebrow": "IT Hardware Outsourcing",
   "h1": "Sourcing & Procurement",
-  "body": "The right hardware at the right price, even when supply is tight. One quote, one order, every brand you need.",
+  "body": "The right technology for every project, even when supply is tight. One plan, one order, one partner.",
   "btn1": "Get a quote",
   "btn2": "Talk to an expert",
-  "ovH2": "Stop chasing stock across five suppliers.",
-  "ovBody": "Enterprise buying is slow when every brand has a different reseller, price list and lead time. We source across authorised manufacturer and distributor channels, compare availability and pricing for you, and bring it together in one quote and one invoice.",
+  "ovH2": "Stop managing five suppliers for one project.",
+  "ovBody": "Technology projects slow down when every component has a different supplier, price list and lead time. We plan what you need, compare availability and pricing across trusted channels, and bring it together in one quote and one invoice.",
   "included": [
    [
-    "Multi-brand sourcing",
-    "Servers, networking, storage, workstations, laptops and accessories in one order."
+    "End-to-end procurement",
+    "Infrastructure, networking, storage and end-user technology in one plan."
    ],
    [
     "Volume pricing",
-    "Better pricing for bulk orders and ongoing programs."
+    "Better pricing for large projects and ongoing programs."
    ],
    [
-    "Like-for-like alternatives",
-    "Matching options when a model is out of stock or end of life."
+    "Equivalent alternatives",
+    "Matching options when an item is unavailable or end of life."
    ],
    [
     "Lead time tracking",
@@ -36,7 +36,7 @@ export const SUBSERVICES = [
    ],
    [
     "One invoice",
-    "Mixed brands, one order, one bill."
+    "Many components, one order, one bill."
    ],
    [
     "Procurement reporting",
@@ -49,8 +49,8 @@ export const SUBSERVICES = [
     "Send a model list, a spec sheet or just the outcome you need."
    ],
    [
-    "We source",
-    "We check stock and pricing across our channels."
+    "We plan",
+    "We match your needs to the right technology and pricing."
    ],
    [
     "You approve",
@@ -64,21 +64,21 @@ export const SUBSERVICES = [
   "outcomes": [
    [
     "Lower cost",
-    "Volume pricing and fewer middlemen."
+    "Volume pricing and fewer vendors to manage."
    ],
    [
     "Less admin",
-    "One contact instead of a supplier for every brand."
+    "One contact instead of a supplier for every component."
    ],
    [
     "Fewer delays",
-    "Alternatives ready before stock becomes a problem."
+    "Alternatives ready before supply becomes a problem."
    ]
   ],
   "who": [
    [
     "Big tech",
-    "Large, repeat orders across many sites."
+    "Large, repeat projects across many sites."
    ],
    [
     "SaaS",
@@ -86,11 +86,11 @@ export const SUBSERVICES = [
    ],
    [
     "AI & research",
-    "Hard-to-find GPU and compute hardware."
+    "Hard-to-find GPU and compute capacity."
    ],
    [
     "Finance and healthcare",
-    "Buyers who need authorised, traceable supply."
+    "Teams that need traceable, compliant procurement."
    ]
   ],
   "related": [
@@ -109,8 +109,8 @@ export const SUBSERVICES = [
   ],
   "faqs": [
    [
-    "Can you source models that are hard to find?",
-    "Usually, yes. Send us the exact spec and we will find stock or suggest a like-for-like alternative."
+    "Can you help with hard-to-find technology?",
+    "Usually, yes. Share your requirements and we will find the right option or suggest an equivalent alternative."
    ],
    [
     "Do you have minimum order quantities?",
@@ -125,16 +125,16 @@ export const SUBSERVICES = [
  {
   "url": "/services/it-hardware-outsourcing/verified-hardware/",
   "parent": "IT Hardware Outsourcing",
-  "seoTitle": "Verified Enterprise Hardware | Genuine & Traceable | RealDeal IT",
-  "meta": "Every unit checked for authenticity and condition, serial-logged and traceable before it ships. No grey market stock, no surprises.",
+  "seoTitle": "Verified Hardware | Tested & Traceable IT Equipment | RealDeal IT",
+  "meta": "Every device checked, logged and traceable before it reaches your teams, so your IT runs on equipment you can trust.",
   "crumb": "Home / Services / IT Hardware Outsourcing / Verified Hardware",
   "eyebrow": "IT Hardware Outsourcing",
   "h1": "Verified Hardware",
-  "body": "Every unit checked, logged and traceable before it reaches you. Genuine hardware only.",
+  "body": "Every device checked, logged and traceable before it reaches your teams. Technology you can trust from day one.",
   "btn1": "Get a quote",
   "btn2": "Talk to an expert",
   "ovH2": "Know exactly what you are installing.",
-  "ovBody": "Counterfeit and grey market parts fail early, void warranties and create audit problems. We inspect every unit we supply, record its serial number and keep a clear trail from source to your site.",
+  "ovBody": "Unverified equipment fails early, causes support issues and creates audit problems. We inspect every device we deliver, record its serial number and keep a clear trail from source to your site.",
   "included": [
    [
     "Authenticity checks",
@@ -160,7 +160,7 @@ export const SUBSERVICES = [
   "steps": [
    [
     "Receive",
-    "Stock arrives at our facility."
+    "Equipment arrives at our facility."
    ],
    [
     "Inspect",
@@ -182,7 +182,7 @@ export const SUBSERVICES = [
    ],
    [
     "Full warranty cover",
-    "Genuine units keep their manufacturer support."
+    "Verified devices keep their manufacturer support."
    ],
    [
     "Audit-ready",
@@ -192,7 +192,7 @@ export const SUBSERVICES = [
   "who": [
    [
     "Finance",
-    "Teams that cannot accept unknown hardware."
+    "Teams that cannot accept unknown devices."
    ],
    [
     "Healthcare",
@@ -200,7 +200,7 @@ export const SUBSERVICES = [
    ],
    [
     "AI & research",
-    "High-value compute that must be genuine and tested."
+    "High-value compute that must be tested and reliable."
    ],
    [
     "Big tech",
@@ -224,15 +224,15 @@ export const SUBSERVICES = [
   "faqs": [
    [
     "Is every unit checked or only a sample?",
-    "Every unit we supply goes through verification before it ships."
+    "Every unit we deliver goes through verification before it ships."
    ],
    [
     "Will I get the serial numbers?",
     "Yes. You receive a serial list with every order."
    ],
    [
-    "Do verified products keep their manufacturer warranty?",
-    "Yes. Products sourced through authorised channels keep their full manufacturer warranty."
+    "Do verified devices keep their manufacturer warranty?",
+    "Yes. Equipment procured through proper channels keeps its full manufacturer warranty."
    ]
   ]
  },
@@ -353,12 +353,12 @@ export const SUBSERVICES = [
  {
   "url": "/services/it-hardware-outsourcing/staging-logistics/",
   "parent": "IT Hardware Outsourcing",
-  "seoTitle": "IT Staging & Logistics | Multi-site Hardware Delivery | RealDeal IT",
-  "meta": "Hardware staged by site, shipped with tracking and delivered to offices, data centers or homes, with the paperwork handled for you.",
+  "seoTitle": "IT Staging & Logistics | Multi-site Technology Rollouts | RealDeal IT",
+  "meta": "Technology staged by site, shipped with tracking and delivered to offices, data centers or homes, with the paperwork handled for you.",
   "crumb": "Home / Services / IT Hardware Outsourcing / Staging & Logistics",
   "eyebrow": "IT Hardware Outsourcing",
   "h1": "Staging & Logistics",
-  "body": "The right hardware at the right site on the right day, whether you ship to one office or fifty.",
+  "body": "The right technology at the right site on the right day, whether you roll out to one office or fifty.",
   "btn1": "Get a quote",
   "btn2": "Talk to an expert",
   "ovH2": "Deliveries planned around your rollout, not the courier.",
@@ -468,11 +468,11 @@ export const SUBSERVICES = [
   "url": "/services/it-hardware-outsourcing/deployment-installation/",
   "parent": "IT Hardware Outsourcing",
   "seoTitle": "IT Deployment & Installation Services | Racking & Desk Setup | RealDeal IT",
-  "meta": "Engineers who rack servers, run cabling, set up desks and confirm everything is live. Hardware installed and working, not just delivered.",
+  "meta": "Engineers who rack servers, run cabling, set up desks and confirm everything is live. Technology installed and working, not just delivered.",
   "crumb": "Home / Services / IT Hardware Outsourcing / Deployment & Installation",
   "eyebrow": "IT Hardware Outsourcing",
   "h1": "Deployment & Installation",
-  "body": "Delivered is not done. Our engineers install, connect and test your hardware so it is live when we leave.",
+  "body": "Delivered is not done. Our engineers install, connect and test your technology so it is live when we leave.",
   "btn1": "Get a quote",
   "btn2": "Talk to an expert",
   "ovH2": "From boxes on the floor to systems in production.",
@@ -536,7 +536,7 @@ export const SUBSERVICES = [
    ],
    [
     "One team accountable",
-    "The people who supplied it also install it."
+    "The people who planned it also install it."
    ]
   ],
   "who": [
@@ -813,7 +813,7 @@ export const SUBSERVICES = [
     "[Confirm hours and languages covered.]"
    ],
    [
-    "Can you support hardware you did not supply?",
+    "Can you support technology you did not provide?",
     "Yes. We review it first, then add it to your support plan."
    ],
    [
@@ -833,7 +833,7 @@ export const SUBSERVICES = [
   "body": "When a remote fix is not enough, an engineer comes to you.",
   "btn1": "Get a quote",
   "btn2": "Talk to support sales",
-  "ovH2": "Hands-on help where your hardware lives.",
+  "ovH2": "Hands-on help where your technology lives.",
   "ovBody": "Some problems need someone in the room: a failed drive, a dead switch, a new starter’s desk. Our engineers visit your offices and data centers to fix, replace and install, then report back on what they did.",
   "included": [
    [
@@ -1037,7 +1037,7 @@ export const SUBSERVICES = [
   ],
   "faqs": [
    [
-    "Do you handle warranty for hardware you did not supply?",
+    "Do you handle warranty for equipment you did not provide?",
     "Yes, once it is added to your support plan."
    ],
    [
