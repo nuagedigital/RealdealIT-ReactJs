@@ -1,1 +1,1 @@
-{"headers":[{"source":"/(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]}],"rewrites":[{"source":"/((?!api/|assets/|img/|frames/|clips/|vendor/).*)","destination":"/index.html"}]}
+{"rewrites":[{"source":"/((?!api/|assets/|img/|frames/|clips/|vendor/).*)","destination":"/index.html"}]}
